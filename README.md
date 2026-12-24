@@ -1,7 +1,7 @@
 ## できること
 
 - kintoneのプラグイン開発
-- kintoneのアプリ構築とJavaScriptカスタマイズ(2025年4月〜、本業。コードは非公開)
+- kintoneのアプリ構築とJavaScriptカスタマイズ(2025年4月〜、本業)
 - Laravel / Next.jsを使ったWebアプリ開発(副業で3か月、6名チーム)
 
 ## 公開しているもの
